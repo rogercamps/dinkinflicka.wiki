@@ -1,6 +1,6 @@
 - Feature: Photos - Required 1st feature with Full CRUD
-- Feature: Albums
 - Feature: Comments
+- Feature: Albums
 - Feature: Favorites
 - Feature: Tags
 - Bonus: Follows
