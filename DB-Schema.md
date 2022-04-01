@@ -4,9 +4,37 @@
 
 ## `Users`
 
+| column name    | data type | details                   |
+|----------------|-----------|---------------------------|
+| id             | integer   | not null, primary key     |
+| userName       | varchar   | not null, unique          |
+| email          | varchar   | not null, unique          |
+| hashedassword  | varchar   | not null                  |
+
+## `Comments`
+
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| userName    | string    | not null, unique          |
-| email       | string    | not null, unique          |
-| password    | string    | not null                  |
+| userId      | integer   | not null, foreign key     |
+| imageId     | integer   | not null, unique          |
+| comment     | text      | not null                  |
+
+## `albums`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| userId      | integer   | not null, foreign key     |
+| title       | varchar   | not null                  |
+
+## `images`
+
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| id          | integer   | not null, primary key     |
+| userId      | integer   | not null, foreign key     |
+| albumId     | integer   | not null                  |
+| imageUrl    | varchar   | not null                  |
+
+
