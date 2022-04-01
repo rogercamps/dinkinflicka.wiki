@@ -20,7 +20,7 @@
 | imageId     | integer   | not null, unique          |
 | comment     | text      | not null                  |
 
-## `albums`
+## `Albums`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -28,7 +28,7 @@
 | userId      | integer   | not null, foreign key     |
 | title       | varchar   | not null                  |
 
-## `images`
+## `Images`
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
