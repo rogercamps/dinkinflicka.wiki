@@ -1,4 +1,4 @@
-- `Feature: Photos - Required 1st feature with Full CRUD`
+## - `Feature: Photos - Required 1st feature with Full CRUD`
 - `Feature: Comments`
 - `Feature: Albums`
 - `Feature: Favorites`
