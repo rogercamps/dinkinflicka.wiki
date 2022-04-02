@@ -1,4 +1,5 @@
-![Screen Shot 2022-04-01 at 20 17 10](https://user-images.githubusercontent.com/18482572/161363829-b222f221-f2aa-4762-b8bf-b6914dd9f850.png)
+![Screen Shot 2022-04-01 at 20 53 30](https://user-images.githubusercontent.com/18482572/161365194-de556fa3-7b1d-4d05-b3f8-119b604718cd.png)
+
 
 # **Database Schema**
 
@@ -31,12 +32,12 @@
 | title       | string    | not null                  |
 * `userId` references `Users` table
 
-## `Likes`
+## `Favorites`
 ***
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | userId      | integer   | not null, primary key     |
 | imageId     | integer   | not null, foreign key     |
-| liked       | boolean   | not null                  |
+| favorited   | boolean   | not null                  |
 * `userId` references `Users` table
 * `imageId` references `Images` table
