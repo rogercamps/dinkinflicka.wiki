@@ -17,5 +17,5 @@
 - U - User can update the title of the picture
 - D - User can delete an image they posted
 ***
-#### `Bonus: AWS Upload`
+#### `4 - Bonus: AWS Upload`
 ***
