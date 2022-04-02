@@ -1,4 +1,4 @@
-***
+1- ***
 #### `1 - Feature: Photos - Required 1st feature with Full CRUD`
 - C - User can add photos with a title
 - R - User can view the pictures and access each picture's own page
