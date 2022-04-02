@@ -5,17 +5,16 @@
 - U - User can update the title of the picture
 - D - User can delete an image they posted
 ***
-### `Feature: Comments`
+#### `Feature: Comments`
 - C - User can add comments to any photo
 - R - User can view the comments for each corresponding picture
 - U - User can update a comment they made
 - D - User can delete comments they posted
 ***
-### `Feature: Likes`
+#### `Feature: Likes`
 - C - User can like pictures
 - R - User can view the pictures and access each picture's own page
 - U - User can update the title of the picture
 - D - User can delete an image they posted
 ***
-### `Bonus: AWS Upload`
-### `Bonus: Google Maps`
+#### `Bonus: AWS Upload`
