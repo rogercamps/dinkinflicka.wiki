@@ -19,7 +19,7 @@
 | userId      | integer   | not null, foreign key     |
 | imageId     | integer   | not null                  |
 | comment     | string    | not null                  |
-*userId references `users` table
+* userId references `users` table
 
 ## `Images`
 ***
