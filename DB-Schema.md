@@ -19,7 +19,7 @@
 | userId      | integer   | not null, foreign key     |
 | imageId     | integer   | not null                  |
 | comment     | string    | not null                  |
-* userId references `users` table
+* `userId` references `Users` table
 
 ## `Images`
 ***
@@ -29,6 +29,7 @@
 | userId      | integer   | not null, foreign key     |
 | imageUrl    | text      | not null                  |
 | title       | string    | not null                  |
+* `userId` references `Users` table
 
 ## `Likes`
 ***
@@ -37,4 +38,5 @@
 | userId      | integer   | not null, primary key     |
 | imageId     | integer   | not null, foreign key     |
 | liked       | boolean   | not null                  |
-
+* `userId` references `Users` table
+* `imageId` references `Images` table
