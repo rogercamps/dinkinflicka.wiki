@@ -1,40 +1,39 @@
-![flickr](https://user-images.githubusercontent.com/18482572/161336363-9592e766-ac69-45a7-bd12-a4c368c421ec.jpeg)
+![Screen Shot 2022-04-01 at 20 17 10](https://user-images.githubusercontent.com/18482572/161363829-b222f221-f2aa-4762-b8bf-b6914dd9f850.png)
 
 # **Database Schema**
 
 ## `Users`
-
+***
 | column name    | data type | details                   |
 |----------------|-----------|---------------------------|
 | id             | integer   | not null, primary key     |
-| userName       | varchar   | not null, unique          |
-| email          | varchar   | not null, unique          |
-| hashedassword  | varchar   | not null                  |
+| userName       | string    | not null, unique          |
+| email          | string    | not null, unique          |
+| hashedassword  | string    | not null                  |
 
 ## `Comments`
-
+***
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | userId      | integer   | not null, foreign key     |
-| imageId     | integer   | not null, unique          |
-| comment     | text      | not null                  |
-
-## `Albums`
-
-| column name | data type | details                   |
-|-------------|-----------|---------------------------|
-| id          | integer   | not null, primary key     |
-| userId      | integer   | not null, foreign key     |
-| title       | varchar   | not null                  |
+| imageId     | integer   | not null          |
+| comment     | string    | not null                  |
 
 ## `Images`
-
+***
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | userId      | integer   | not null, foreign key     |
-| albumId     | integer   | not null                  |
-| imageUrl    | varchar   | not null                  |
+| imageUrl    | text      | not null                  |
+| title       | string    | not null                  |
 
+## `Likes`
+***
+| column name | data type | details                   |
+|-------------|-----------|---------------------------|
+| userId      | integer   | not null, primary key     |
+| imageId     | integer   | not null, foreign key     |
+| liked       | boolean   | not null                  |
 
